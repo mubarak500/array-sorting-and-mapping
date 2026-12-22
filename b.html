@@ -1,0 +1,15 @@
+<html>
+    <body>
+        <p id="i1"></p>
+        <p id="i2"></p>
+        <script>
+            var ar=[8,1,7,3,5,2,0,6];
+            functin f1(num){
+                return num*5;
+            }
+            var newar=ar.map(f1);
+            document.getElementById("i1").innerHTML="Original Array : "+ar;
+             document.getElementById("i1").innerHTML ="Array after mapping : "+ newar;
+        </script>
+    </body>
+</html>
